@@ -21,7 +21,8 @@ Welcome to the nextwave-platform wiki!
 
 ### 技術ドキュメント
 - **[[DynamoDB設計]()](./DynamoDB-Design)** - テーブル設計、アクセスパターン、GSI設計
-- **[[API仕様](https://github.com/kenjiwilkins/nextwave-platform/wiki/Express-API-Route-Analysis)](./API-Specification)** - エンドポイント一覧とリクエスト/レスポンス定義
+- **[[API仕様]()](./API-Specification)** - エンドポイント一覧とリクエスト/レスポンス定義
+ - [旧システムAPI](https://github.com/kenjiwilkins/nextwave-platform/wiki/Express-API-Route-Analysis)
 - **[[認証フロー]()](./Authentication-Flow)** - Cognito認証の実装詳細
 - **[[環境戦略]()](./Environment-Strategy)** - Beta/Production環境の運用方法
 
