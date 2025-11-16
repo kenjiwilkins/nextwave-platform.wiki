@@ -32,7 +32,7 @@ Welcome to the nextwave-platform wiki!
 - **[[トラブルシューティング]()](./Troubleshooting)** - よくある問題と解決方法
 
 ### 進捗管理
-- **[[進捗トラッキング]()](./Progress-Tracking)** - タスクの完了状況
+- **[[進捗トラッキング](https://github.com/kenjiwilkins/nextwave-platform/wiki/Progress-Tracking)](./Progress-Tracking)** - タスクの完了状況
 - **[[既知の課題]()](./Known-Issues)** - 課題リストと対応状況
 - **[[決定事項]()](./Decisions)** - 重要な技術的決定の記録
 
