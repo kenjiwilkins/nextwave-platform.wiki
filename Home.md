@@ -11,7 +11,7 @@ Welcome to the nextwave-platform wiki!
 - **[[技術スタック]()](./Tech-Stack)** - 使用する技術とその選定理由
 
 ### 移行計画
-- **[[移行フェーズ]()](./Migration-Phases)** - 全体のフェーズとタイムライン
+- **[[移行フェーズ](https://github.com/kenjiwilkins/nextwave-platform/wiki/Migration-Phase)](./Migration-Phases)** - 全体のフェーズとタイムライン
 - **[[Phase 1: 調査・設計]()](./Phase-1-Investigation)** - 既存システム分析とDynamoDB設計
 - **[[Phase 2: 基盤構築]()](./Phase-2-Infrastructure)** - SST、DynamoDB、Cognitoのセットアップ
 - **[[Phase 3: バックエンド移行]()](./Phase-3-Backend)** - Lambda関数実装とデータ移行
