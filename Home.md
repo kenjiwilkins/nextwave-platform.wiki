@@ -27,6 +27,7 @@ Welcome to the nextwave-platform wiki!
 - **[[認証フロー]()](./Authentication-Flow)** - Cognito認証の実装詳細
   - [旧システム認証フロー](https://github.com/kenjiwilkins/nextwave-platform/wiki/Old-Authentication-Flow)
 - **[[環境戦略]()](./Environment-Strategy)** - Beta/Production環境の運用方法
+  - [旧システム環境設定](https://github.com/kenjiwilkins/nextwave-platform/wiki/Old-Env-variables)
 - **[[Frontend Sitemap]]() - Front end ページ構成
   - [旧システムFE](https://github.com/kenjiwilkins/nextwave-platform/wiki/Old-Frontend-API-Call-points)
 
