@@ -8,7 +8,7 @@ Welcome to the nextwave-platform wiki!
 ### [プロジェクト概要]()
 - **[プロジェクト概要](https://github.com/kenjiwilkins/nextwave-platform/wiki/Project-Overview)** - プロジェクトの目的、背景、ゴール
 - **[[アーキテクチャ設計]()](./Architecture-Design)** - 現行システムと目標システムの構成
-- **[[技術スタック]()](./Tech-Stack)** - 使用する技術とその選定理由
+- **[[技術スタック](https://github.com/kenjiwilkins/nextwave-platform/wiki/Tech-Stack)](./Tech-Stack)** - 使用する技術とその選定理由
 
 ### 移行計画
 - **[[移行フェーズ](https://github.com/kenjiwilkins/nextwave-platform/wiki/Migration-Phase)](./Migration-Phases)** - 全体のフェーズとタイムライン
