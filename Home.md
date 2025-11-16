@@ -12,16 +12,16 @@ Welcome to the nextwave-platform wiki!
 
 ### 移行計画
 - **[[移行フェーズ](https://github.com/kenjiwilkins/nextwave-platform/wiki/Migration-Phase)](./Migration-Phases)** - 全体のフェーズとタイムライン
-- **[[Phase 1: 調査・設計]()](./Phase-1-Investigation)** - 既存システム分析とDynamoDB設計
-- **[[Phase 2: 基盤構築]()](./Phase-2-Infrastructure)** - SST、DynamoDB、Cognitoのセットアップ
-- **[[Phase 3: バックエンド移行]()](./Phase-3-Backend)** - Lambda関数実装とデータ移行
-- **[[Phase 4: フロントエンド移行]()](./Phase-4-Frontend)** - Next.js移行とVercelデプロイ
-- **[[Phase 5: テスト・最適化]()](./Phase-5-Testing)** - E2Eテストとパフォーマンス最適化
-- **[[Phase 6: 本番移行]()](./Phase-6-Production)** - カットオーバー戦略と本番デプロイ
+- **[[Phase 1: 調査・設計](https://github.com/kenjiwilkins/nextwave-platform/issues/2)](./Phase-1-Investigation)** - 既存システム分析とDynamoDB設計
+- **[[Phase 2: 基盤構築](https://github.com/kenjiwilkins/nextwave-platform/issues/3)](./Phase-2-Infrastructure)** - SST、DynamoDB、Cognitoのセットアップ
+- **[[Phase 3: バックエンド移行](https://github.com/kenjiwilkins/nextwave-platform/issues/4)](./Phase-3-Backend)** - Lambda関数実装とデータ移行
+- **[[Phase 4: フロントエンド移行](https://github.com/kenjiwilkins/nextwave-platform/issues/5)](./Phase-4-Frontend)** - Next.js移行とVercelデプロイ
+- **[[Phase 5: テスト・最適化](https://github.com/kenjiwilkins/nextwave-platform/issues/6)](./Phase-5-Testing)** - E2Eテストとパフォーマンス最適化
+- **[[Phase 6: 本番移行](https://github.com/kenjiwilkins/nextwave-platform/issues/7)](./Phase-6-Production)** - カットオーバー戦略と本番デプロイ
 
 ### 技術ドキュメント
 - **[[DynamoDB設計]()](./DynamoDB-Design)** - テーブル設計、アクセスパターン、GSI設計
-- **[[API仕様]()](./API-Specification)** - エンドポイント一覧とリクエスト/レスポンス定義
+- **[[API仕様](https://github.com/kenjiwilkins/nextwave-platform/wiki/Express-API-Route-Analysis)](./API-Specification)** - エンドポイント一覧とリクエスト/レスポンス定義
 - **[[認証フロー]()](./Authentication-Flow)** - Cognito認証の実装詳細
 - **[[環境戦略]()](./Environment-Strategy)** - Beta/Production環境の運用方法
 
