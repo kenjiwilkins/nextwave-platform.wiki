@@ -6,7 +6,7 @@ Welcome to the nextwave-platform wiki!
 ## 📚 ドキュメント構成
 
 ### [プロジェクト概要]()
-- **[プロジェクト概要]()** - プロジェクトの目的、背景、ゴール
+- **[プロジェクト概要](https://github.com/kenjiwilkins/nextwave-platform/wiki/Project-Overview)** - プロジェクトの目的、背景、ゴール
 - **[[アーキテクチャ設計]()](./Architecture-Design)** - 現行システムと目標システムの構成
 - **[[技術スタック]()](./Tech-Stack)** - 使用する技術とその選定理由
 
