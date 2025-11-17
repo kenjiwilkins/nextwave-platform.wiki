@@ -35,6 +35,7 @@ Welcome to the nextwave-platform wiki!
 
 ### 運用・開発
 - **[[開発ワークフロー](https://github.com/kenjiwilkins/nextwave-platform/wiki/Development-Workflow)](./Development-Workflow)** - ブランチ戦略、PR、デプロイフロー
+- [環境分離戦略](https://github.com/kenjiwilkins/nextwave-platform/wiki/Env-separation-strategy)
 - **[[ローカル開発環境]()](./Local-Development)** - セットアップ手順と開発Tips
 - **[[CI/CD]()](./CI-CD)** - GitHub Actionsの設定とデプロイ自動化
 - [エラーハンドリング](https://github.com/kenjiwilkins/nextwave-platform/wiki/Error-logging-design)
