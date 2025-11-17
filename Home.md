@@ -21,6 +21,7 @@ Welcome to the nextwave-platform wiki!
 
 ### 技術ドキュメント
 - **[[DynamoDB設計]()](./DynamoDB-Design)** - テーブル設計、アクセスパターン、GSI設計
+- [Cognito設計](https://github.com/kenjiwilkins/nextwave-platform/wiki/Cognito-User-Definition)
   - [旧システムDB設計](https://github.com/kenjiwilkins/nextwave-platform/wiki/Old-MongoDB-Schema)
 - **[[API仕様](https://github.com/kenjiwilkins/nextwave-platform/wiki/API-Architecture)](./API-Specification)** - エンドポイント一覧とリクエスト/レスポンス定義
 - [API Gateway 設定](https://github.com/kenjiwilkins/nextwave-platform/wiki/API-Gateway-Route-Settings)
