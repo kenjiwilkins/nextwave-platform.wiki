@@ -37,6 +37,7 @@ Welcome to the nextwave-platform wiki!
 - **[[開発ワークフロー](https://github.com/kenjiwilkins/nextwave-platform/wiki/Development-Workflow)](./Development-Workflow)** - ブランチ戦略、PR、デプロイフロー
 - **[[ローカル開発環境]()](./Local-Development)** - セットアップ手順と開発Tips
 - **[[CI/CD]()](./CI-CD)** - GitHub Actionsの設定とデプロイ自動化
+- [エラーハンドリング](https://github.com/kenjiwilkins/nextwave-platform/wiki/Error-logging-design)
 - **[[トラブルシューティング]()](./Troubleshooting)** - よくある問題と解決方法
 
 ### 進捗管理
