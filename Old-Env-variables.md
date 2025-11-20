@@ -26,7 +26,7 @@
 |-------|------|--------|------|
 | `NODE_ENV` | 実行環境 | `development`, `test`, `production` | 環境分岐、CORS設定、MongoDB接続先 |
 | `PORT` | サーバーポート | `5000` (開発), Heroku自動設定 (本番) | Expressサーバーのリスニングポート |
-| `MONGODB_URI` | MongoDB接続文字列 | `mongodb+srv://user:pass@cluster.mongodb.net/dbname` | データベース接続 |
+
 
 #### セッション・Cookie設定
 
