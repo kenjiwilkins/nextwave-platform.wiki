@@ -83,9 +83,9 @@
 ### フロントエンド
 - **フレームワーク**: Next.js 15+ (App Router)
 - **言語**: TypeScript
-- **ホスティング**: Vercel
+- **ホスティング**: cloudfront + open next https://sst.dev/docs/component/aws/nextjs/ 
 - **状態管理**: React Context / Zustand
-- **スタイリング**: Tailwind CSS
+- **スタイリング**: Tailwind CSS + shadcn/ui
 - **認証**: AWS Amplify (Cognito統合)
 
 ### バックエンド
